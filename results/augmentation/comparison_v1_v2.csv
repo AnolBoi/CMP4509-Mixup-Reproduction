@@ -1,0 +1,5 @@
+checkpoint,method,v1 no-aug (%),v2 aug+norm (%),change (pts)
+best,ERM,71.35 ± 0.29,77.88 ± 0.86,6.53
+best,Mixup,71.89 ± 0.30,76.38 ± 0.95,4.49
+final,ERM,68.93 ± 0.25,77.77 ± 0.89,8.84
+final,Mixup,70.80 ± 0.74,76.56 ± 0.66,5.76

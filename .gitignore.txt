@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# CIFAR-10 dataset
+data/
+
+# Trained checkpoints
+*.pth
+*.pt
+
+# Archives
+*.zip
+
+# Generated experiment directories
+results_final/
+results_aug/
+
+# System files
+.DS_Store
+Thumbs.db
